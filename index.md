@@ -111,8 +111,8 @@ I hold several certifications across machine learning, cloud development, and ag
 
 #### Google Cloud (GCP)
 * **Professional Data Engineer**
-* **Professional Machine Learning Engineer**
 * **Generative AI Leader**
+* **Professional Machine Learning Engineer** (inactive)
 
 #### Agile & Leadership
 * **Professional Scrum Master I (PSM I)**
@@ -153,14 +153,15 @@ You can also check my [Google Scholar account](https://scholar.google.com/citati
 10. **J. Kohl and A. Bauer**: Role-based diagnosis for distributed vehicle functions. In *Proceedings of the 21st International Workshop on the Principles of Diagnosis (DX)*, 2010. [Link](assets/docs/2010%20Role-Based%20Diagnosis%20for%20Distributed%20Vehicle%20Functions.pdf).
 
 ### Non-peer reviewed publications
-1. **M. Menzel, J. Kohl**: Small models, high quality: Inside BMW Group’s experiments evaluating domain-specific language models, 2026. [Google Blog](https://cloud.google.com/blog/topics/manufacturing/how-bmw-is-testing-slms-not-llms-for-in-vehicle-voice-commands).
-2. **J. Wildgruber, J. Kohl, T. Bindel, L. Gloger, T. Takher, O. Kruse, H. Vu, A. Krisnan, S. Saxena, K. Robins**: Innovating at speed: BMW's Generative AI solution for cloud incident analysis, 2025. [AWS Blog](https://aws.amazon.com/blogs/machine-learning/innovating-at-speed-bmws-generative-ai-solution-for-cloud-incident-analysis/).
-3. **P. Altmann, A. Gross, C. Müller, J. Kohl, J. Frielinghaus, L. Mödl, S. Marzani**: How BMW is using AWS as native development target to scale and automate embedded software development, 2025. [AWS Blog](https://aws.amazon.com/de/blogs/industries/how-bmw-uses-aws-to-scale-and-automate-sdv-with-virtual-ecus/).
-4. **J. Kohl, L. Gloger, R. Costa, O. Kruse, M. Luitz, D. Katz, G. Barbeito, M. Schweier, R. French, J. Schroeder, T. Riedl, R. Perri, Y. Mostafa**: Generative AI Toolkit - a framework for increasing the quality of LLM-based applications over their whole life cycle, *arXiv preprint arXiv:2412.14215*, 2024. [arXiv](https://arxiv.org/abs/2412.14215).
-5. **S. Kallin, S. Molau, J. Kohl, B. Jones, C. Müller**: How BMW Group migrated the BMW ConnectedDrive backend to AWS, 2024. [AWS Blog](https://aws.amazon.com/de/blogs/migration-and-modernization/accelerating-to-the-cloud-bmw-connecteddrives-migration-to-aws-and-lessons-for-the-road-ahead).
-6. **J. Kohl, B. Jones, C. Müller, D. Engelhardt, L. Zinovyeva, N. Castro, S. Saxena, S. Khodjaev**: BMW Group develops a GenAI assistant to accelerate infrastructure optimization on AWS, 2024. [AWS Blog](https://aws.amazon.com/de/blogs/industries/bmw-group-develops-a-genai-assistant-to-accelerate-infrastructure-optimization-on-aws/).
-7. **J. Kohl, B. Jones, C. Müller, D. Engelhardt, M. Arrais, S. Kallin**: How BMW Group use automation to achieve end-to-end compliance at scale on AWS, 2024. [AWS Blog](https://aws.amazon.com/de/blogs/mt/how-bmw-group-uses-automation-to-achieve-end-to-end-compliance-at-scale-on-aws/).
-8. **N. Olivain, P. Tiefenbacher and J. Kohl**: Bayesian structural learning for an improved diagnosis of cyber-physical systems, *arXiv preprint arXiv:2104.00987*, 2021. [arXiv](https://arxiv.org/abs/2104.00987).
+1. **J. Kohl, L. Stappen, M. Haubold, V. Wenninger, B. Jones, V. Omeltchenko, A. Krishnan**: How the BMW Group Governs Hundreds of Agents across thousands of developers, 2026. TBP.
+2. **M. Menzel, J. Kohl**: Small models, high quality: Inside BMW Group’s experiments evaluating domain-specific language models, 2026. [Google Blog](https://cloud.google.com/blog/topics/manufacturing/how-bmw-is-testing-slms-not-llms-for-in-vehicle-voice-commands).
+3. **J. Wildgruber, J. Kohl, T. Bindel, L. Gloger, T. Takher, O. Kruse, H. Vu, A. Krisnan, S. Saxena, K. Robins**: Innovating at speed: BMW's Generative AI solution for cloud incident analysis, 2025. [AWS Blog](https://aws.amazon.com/blogs/machine-learning/innovating-at-speed-bmws-generative-ai-solution-for-cloud-incident-analysis/).
+4. **P. Altmann, A. Gross, C. Müller, J. Kohl, J. Frielinghaus, L. Mödl, S. Marzani**: How BMW is using AWS as native development target to scale and automate embedded software development, 2025. [AWS Blog](https://aws.amazon.com/de/blogs/industries/how-bmw-uses-aws-to-scale-and-automate-sdv-with-virtual-ecus/).
+5. **J. Kohl, L. Gloger, R. Costa, O. Kruse, M. Luitz, D. Katz, G. Barbeito, M. Schweier, R. French, J. Schroeder, T. Riedl, R. Perri, Y. Mostafa**: Generative AI Toolkit - a framework for increasing the quality of LLM-based applications over their whole life cycle, *arXiv preprint arXiv:2412.14215*, 2024. [arXiv](https://arxiv.org/abs/2412.14215).
+6. **S. Kallin, S. Molau, J. Kohl, B. Jones, C. Müller**: How BMW Group migrated the BMW ConnectedDrive backend to AWS, 2024. [AWS Blog](https://aws.amazon.com/de/blogs/migration-and-modernization/accelerating-to-the-cloud-bmw-connecteddrives-migration-to-aws-and-lessons-for-the-road-ahead).
+7. **J. Kohl, B. Jones, C. Müller, D. Engelhardt, L. Zinovyeva, N. Castro, S. Saxena, S. Khodjaev**: BMW Group develops a GenAI assistant to accelerate infrastructure optimization on AWS, 2024. [AWS Blog](https://aws.amazon.com/de/blogs/industries/bmw-group-develops-a-genai-assistant-to-accelerate-infrastructure-optimization-on-aws/).
+8. **J. Kohl, B. Jones, C. Müller, D. Engelhardt, M. Arrais, S. Kallin**: How BMW Group use automation to achieve end-to-end compliance at scale on AWS, 2024. [AWS Blog](https://aws.amazon.com/de/blogs/mt/how-bmw-group-uses-automation-to-achieve-end-to-end-compliance-at-scale-on-aws/).
+9. **N. Olivain, P. Tiefenbacher and J. Kohl**: Bayesian structural learning for an improved diagnosis of cyber-physical systems, *arXiv preprint arXiv:2104.00987*, 2021. [arXiv](https://arxiv.org/abs/2104.00987).
 
 </div>
 </details>
@@ -179,6 +180,7 @@ You can also check my [Google Scholar account](https://scholar.google.com/citati
 </summary>
 <div markdown="1">
 
+1. **L. Boos, F. Musazade, J. Kohl, J. Wagner**: BMW Group's Multi-Agent Approach to Testing Embedded Devices on AWS. *AWS Deep Dive Days Generative AI 2026*, 2026.
 1. **J. Kohl**: Optimizing automotive software development workflows with AI/ GenAI. *Move MOBILITY RE-IMAGINED 2026*, 2026.
 2. **J. Kohl**: Automated Structural/ White-Box Testing of LLM-Based Agents. *EuroSTAR 2026*, 2026.
 3. **J. Kohl**: Optimizing automotive software development workflows with AI/ GenAI. *European AI and software-defined vehicle summit 2026*, 2026.
