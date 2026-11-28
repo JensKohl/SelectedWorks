@@ -153,7 +153,7 @@ You can also check my [Google Scholar account](https://scholar.google.com/citati
 10. **J. Kohl and A. Bauer**: Role-based diagnosis for distributed vehicle functions. In *Proceedings of the 21st International Workshop on the Principles of Diagnosis (DX)*, 2010. [Link](assets/docs/2010%20Role-Based%20Diagnosis%20for%20Distributed%20Vehicle%20Functions.pdf).
 
 ### Non-peer reviewed publications
-1. **J. Kohl, L. Stappen, M. Haubold, V. Wenninger, B. Jones, V. Omeltchenko, A. Krishnan**: How the BMW Group Governs Hundreds of Agents across thousands of developers, 2026. TBP.
+1. **J. Kohl, L. Stappen, M. Haubold, V. Wenninger, B. Jones, V. Omeltchenko, A. Krishnan**: How the BMW Group Governs Hundreds of Agents across thousands of developers, 2026. [AWS Blog](https://aws.amazon.com/blogs/machine-learning/how-the-bmw-group-governs-hundreds-of-agents-across-thousands-of-developers/).
 2. **M. Menzel, J. Kohl**: Small models, high quality: Inside BMW Group’s experiments evaluating domain-specific language models, 2026. [Google Blog](https://cloud.google.com/blog/topics/manufacturing/how-bmw-is-testing-slms-not-llms-for-in-vehicle-voice-commands).
 3. **J. Wildgruber, J. Kohl, T. Bindel, L. Gloger, T. Takher, O. Kruse, H. Vu, A. Krisnan, S. Saxena, K. Robins**: Innovating at speed: BMW's Generative AI solution for cloud incident analysis, 2025. [AWS Blog](https://aws.amazon.com/blogs/machine-learning/innovating-at-speed-bmws-generative-ai-solution-for-cloud-incident-analysis/).
 4. **P. Altmann, A. Gross, C. Müller, J. Kohl, J. Frielinghaus, L. Mödl, S. Marzani**: How BMW is using AWS as native development target to scale and automate embedded software development, 2025. [AWS Blog](https://aws.amazon.com/de/blogs/industries/how-bmw-uses-aws-to-scale-and-automate-sdv-with-virtual-ecus/).
@@ -180,23 +180,24 @@ You can also check my [Google Scholar account](https://scholar.google.com/citati
 </summary>
 <div markdown="1">
 
-1. **L. Boos, F. Musazade, J. Kohl, J. Wagner**: BMW Group's Multi-Agent Approach to Testing Embedded Devices on AWS. *AWS Deep Dive Days Generative AI 2026*, 2026.
-1. **J. Kohl**: Optimizing automotive software development workflows with AI/ GenAI. *Move MOBILITY RE-IMAGINED 2026*, 2026.
-2. **J. Kohl**: Automated Structural/ White-Box Testing of LLM-Based Agents. *EuroSTAR 2026*, 2026.
-3. **J. Kohl**: Optimizing automotive software development workflows with AI/ GenAI. *European AI and software-defined vehicle summit 2026*, 2026.
-4. **J. Kohl**: Sports and artificial intelligence. *Professional Darts Corporation (PDC) Europe Poker Charity Turnier 2026*, 2026. [Slides](assets/docs/2026%20PDC%20Europe%20Darts%20Charity%20-%20Sports%20und%20AI.pdf).
-5. **J. Kohl**: Automated structural testing of LLM-based agents. *Google 3 Minutes of AI IRL*, 2025.
-6. **A. Krishnan, J. Kohl**: Accelerated Root Cause Analysis at BMW with Amazon Bedrock Agents. *AWS Deep Dive Days 2025*, 2025.
-7. **J. Kohl, Y. Mostafa, M. Radulescu Kober**: Evaluating and testing customer-facing Generative AI systems at scale. *AWS Deep Dive Days 2025*, 2025.
-8. **O. Schnaack, K. Robins, J. Kohl**: BMW speeds car development with a new app for defect ticket routing, *AWS re:Invent 2024*, 2024. [Video](https://www.youtube.com/watch?v=ScTLkWMKfIs).
-9. **J. Kohl, L. Gloger, O. Kruse**: Increasing the quality of LLM-based agents by accelerating the feedback loop. *AWS Deep Dive Days October 2024*, 2024.
-10. **J. Kohl, M. Tava**: Using Generative AI To Optimize Cloud Rooms Performance and Costs. *InfoQ Dev Summit*, 2024.
-11. **J. Kohl, C. Müller**: How BMW scales the software-defined vehicle using cloud-native tools. *AWS Summit 2024*, 2024.
-12. **J. Kohl, C. Müller**: BMW Group accelerates cloud optimization using Amazon Bedrock. *AWS Deep Dive Days 2024*, 2024. [Slides](https://d1ybtq23qyanx7.cloudfront.net/_assets/local/slides/GenAIDeepDive2024_SES201_BMW_Group_accelerates_cloud_optimization_using_Amazon_Bedrock.pdf).
-13. **J. Kohl**: Developing GenAI assistant to accelerate cloud infrastructure optimization. *AWS re:Invent 2023*, 2023. [Video](https://youtu.be/1Lat8dP7Eq0?si=MHyavcQvHizv1Vy7&t=2453).
-14. **J. Kohl**: Scaling end-to-end cloud governance. *AWS re:Invent 2023*, 2023. [Video](https://www.youtube.com/watch?v=nu69JLkc0G8?si=J4G4mUOVnV7qVtGq&t=2332).
-15. **J. Kohl**: BMW Group's AI-based automotive Proactive Care Workflow. *AWS re:Invent 2022*, 2022. [Video](https://www.youtube.com/watch?v=SI2kk-4Jskk&t=250s).
-16. **J. Kohl**: Vision for Engineering Workplace 2025. *4th International IPS Cable Simulation Conference 2019*, 2019.
+1. **J. Kohl, T. Riedl**: Self-hosted models and Sovereign AI: Challenges, Lessons learned and outlook, *Capgemini Sovereign Cloud Night*, 2026.
+2. **L. Boos, F. Musazade, J. Kohl, J. Wagner**: BMW Group's Multi-Agent Approach to Testing Embedded Devices on AWS. *AWS Deep Dive Days Generative AI 2026*, 2026.
+3. **J. Kohl**: Optimizing automotive software development workflows with AI/ GenAI. *Move MOBILITY RE-IMAGINED 2026*, 2026.
+4. **J. Kohl**: Automated Structural/ White-Box Testing of LLM-Based Agents. *EuroSTAR 2026*, 2026.
+5. **J. Kohl**: Optimizing automotive software development workflows with AI/ GenAI. *European AI and software-defined vehicle summit 2026*, 2026.
+6. **J. Kohl**: Sports and artificial intelligence. *Professional Darts Corporation (PDC) Europe Poker Charity Turnier 2026*, 2026. [Slides](assets/docs/2026%20PDC%20Europe%20Darts%20Charity%20-%20Sports%20und%20AI.pdf).
+7. **J. Kohl**: Automated structural testing of LLM-based agents. *Google 3 Minutes of AI IRL*, 2025.
+8. **A. Krishnan, J. Kohl**: Accelerated Root Cause Analysis at BMW with Amazon Bedrock Agents. *AWS Deep Dive Days 2025*, 2025.
+9. **J. Kohl, Y. Mostafa, M. Radulescu Kober**: Evaluating and testing customer-facing Generative AI systems at scale. *AWS Deep Dive Days 2025*, 2025.
+10. **O. Schnaack, K. Robins, J. Kohl**: BMW speeds car development with a new app for defect ticket routing, *AWS re:Invent 2024*, 2024. [Video](https://www.youtube.com/watch?v=ScTLkWMKfIs).
+11. **J. Kohl, L. Gloger, O. Kruse**: Increasing the quality of LLM-based agents by accelerating the feedback loop. *AWS Deep Dive Days October 2024*, 2024.
+12. **J. Kohl, M. Tava**: Using Generative AI To Optimize Cloud Rooms Performance and Costs. *InfoQ Dev Summit*, 2024.
+13. **J. Kohl, C. Müller**: How BMW scales the software-defined vehicle using cloud-native tools. *AWS Summit 2024*, 2024.
+14. **J. Kohl, C. Müller**: BMW Group accelerates cloud optimization using Amazon Bedrock. *AWS Deep Dive Days 2024*, 2024. [Slides](https://d1ybtq23qyanx7.cloudfront.net/_assets/local/slides/GenAIDeepDive2024_SES201_BMW_Group_accelerates_cloud_optimization_using_Amazon_Bedrock.pdf).
+15. **J. Kohl**: Developing GenAI assistant to accelerate cloud infrastructure optimization. *AWS re:Invent 2023*, 2023. [Video](https://youtu.be/1Lat8dP7Eq0?si=MHyavcQvHizv1Vy7&t=2453).
+16. **J. Kohl**: Scaling end-to-end cloud governance. *AWS re:Invent 2023*, 2023. [Video](https://www.youtube.com/watch?v=nu69JLkc0G8?si=J4G4mUOVnV7qVtGq&t=2332).
+17. **J. Kohl**: BMW Group's AI-based automotive Proactive Care Workflow. *AWS re:Invent 2022*, 2022. [Video](https://www.youtube.com/watch?v=SI2kk-4Jskk&t=250s).
+18. **J. Kohl**: Vision for Engineering Workplace 2025. *4th International IPS Cable Simulation Conference 2019*, 2019.
 
 </div>
 </details>
@@ -206,8 +207,11 @@ You can also check my [Google Scholar account](https://scholar.google.com/citati
 ## 📜 Patents
 <a id="-patents"></a>
 
-1. **A. Ganser, J. Kohl**: Method and System for Migrating Software between cloud systems, 2025. Link: [German patent library DPMA](https://register.dpma.de/DPMAregister/pat/register?AKZ=1020241132183).
-2. **P. Tiefenbacher, T. Billinger, J. Kohl**: Method for operating a motor vehicle comprising an internal combustion engine, control unit and motor vehicle, 2021. Link: [German patent library DPMA](https://register.dpma.de/DPMAregister/pat/register?AKZ=1020211139821).
-3. **C. Guist, J. Kohl**: Method for providing a component using additive manufacturing, 2019. Link: [German patent library DPMA](https://register.dpma.de/DPMAregister/pat/register?AKZ=1020191344468).
-
-*Note: 14 additional AI and GenAI patents pending.*
+1. **M. Luitz, L. Gloger, J. Kohl**: Verfahren und Vorrichtung zur Übertragung von Testszenarien zwischen Software-Agenten, 2026. Link: [German Patent Office](https://register.dpma.de/DPMAregister/pat/register?AKZ=1020251075026).
+2. **L. Gloger, J. Kohl, M. Luitz**: Verfahren zum Testen einer Large-Language-Model-Anwendung, Computerprogramm, Vorrichtung und Fahrzeug, 2026. Link: [German Patent Office](https://register.dpma.de/DPMAregister/pat/register?AKZ=1020251075328).
+3. **J. Kohl, L. Gloger, M. Luitz**: Verfahren zur Fehlererkennung eines Fehlers einer Large-Language-Model-Anwendung, Computerprogramm, Vorrichtung und Fahrzeug, 2026. Link:  [German Patent Office](https://register.dpma.de/DPMAregister/pat/register?AKZ=1020251075417).
+4.  **A. Ganser, J. Kohl**: Method and System for Migrating Software/ Software-Codes between cloud systems, 2025. Link: [German Patent Office](https://register.dpma.de/DPMAregister/pat/register?AKZ=1020241132183).
+5. **P. Tiefenbacher, J. Kohl, T. Billinger**: Method for operating a motor vehicle having an internal combustion engine, control unit and motor vehicle (with reinforcement learning), 2021. Link: [German Patent Office](https://register.dpma.de/DPMAregister/pat/register?AKZ=1020211139821).
+6. **C. Guist, J. Kohl**: Process for the provision of a component by means of additive manufacturing/ Verfahren zur Bereitstellung eines Bauteils mittels additiver Fertigung, 2019. Link: [German Patent Office](https://register.dpma.de/DPMAregister/pat/register?AKZ=1020191344468).
+   
+*Note: 11 patents on artificial intelligence/ Generative AI topics pending. *
