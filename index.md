@@ -11,18 +11,18 @@ This page provides deeper technical context on selected AI, Generative AI, and c
 
 I am an engineering leader driving cloud platforms and large-scale AI and Generative AI systems. I have over two decades of industry experience, including more than a decade leading cross-functional teams on high-impact AI, cloud, and strategic initiatives. At the **BMW Group**, the machine learning teams I built and led developed features and models interacting with **millions of vehicles**.
 
-My career has evolved from writing **real-time embedded C/C++** for the BMW Superbike racing team to architecting **enterprise-scale Generative AI** solutions. Currently, I lead teams building **LLM-based agents** at the BMW Group, using GenAI to optimize productivity for hundreds of software developers as well as the Connected Vehicle backend serving **23M vehicles**. I combine hands-on system design with end-to-end technical ownership.
+My career has evolved from writing **real-time embedded C/C++** for the BMW Superbike racing team to architecting **enterprise-scale Generative AI** solutions. Currently, I lead teams building **LLM-based agents** at the BMW Group, using GenAI to optimize productivity for hundreds of software developers as well as the Connected Vehicle backend serving **24M vehicles**. I combine hands-on system design with end-to-end technical ownership.
 
 I also enjoy teaching an introductory hands-on course on **Machine Learning, Generative AI, and LLM-based agents** at [Fresenius University Munich](https://www.hs-fresenius.com/location/munich/), which also covers **Data Science** and **Reinforcement Learning** for LLM and games ([**Course Materials & Notebooks**](https://github.com/JensKohl/Lecture_Materials_Technical_Applications_Data_Management)).
 
-Additionally, I currently hold 9 professional certifications across AWS, Google Cloud and agile leadership.
+Additionally, I currently hold 9 professional certifications across AWS, Google Cloud, and agile leadership.
 
 ## 🏆 Featured Highlights
 
 | **Strategic Pillar** | **Foundational AI Reliability** | **Enterprise Cloud Operations** |
 | :--- | :--- | :--- |
 | **Innovation Strategy** | [**Structural testing of LLM-based agents**](#structural-testing-for-llm-based-agents)<br>One of the first frameworks enabling unit- and integration-level testing of LLM-based agents, adopted within a BMW GenAI platform. <br>🏆 **BMW Connected Company Innovation Award (Q1 2025)** for this work.<br>Publication: [IEEE](https://ieeexplore.ieee.org/abstract/document/11401679) \| Open access: [arXiv](https://arxiv.org/abs/2601.18827) \| Source: [GitHub](https://github.com/awslabs/generative-ai-toolkit) | [**GenAI cloud optimization bot**](#generative-ai-based-cloud-assistant)<br>Optimizing cloud accounts at scale via LLM-based multi-agent system.<br>Case study: [AWS Case Study](https://aws.amazon.com/solutions/case-studies/bmw-generative-ai/) \| Video: [AWS re:Invent Innovation Talk](https://youtu.be/1Lat8dP7Eq0?si=V6DHfae2EGjnYsGt&t=2458) \| Publication: [AWS blog](https://aws.amazon.com/blogs/industries/bmw-group-develops-a-genai-assistant-to-accelerate-infrastructure-optimization-on-aws/) \| Additional reach: [Facebook post (~1.9M views)](https://www.facebook.com/amazonwebservices/videos/1126783061768882) |
-| **Platform Engineering** | [**Generative AI toolkit**](#generative-ai-toolkit)<br>Lead architect for open-source LLM lifecycle automation.<br>Publication: [arXiv](https://arxiv.org/abs/2412.14215) \| Source: [GitHub](https://github.com/awslabs/generative-ai-toolkit) | [**Scaling end-to-end cloud governance**](#scaling-cloud-governance)<br>Automating compliance for a cloud backend for 23M vehicles with 1,300+ services.<br>Publication: [AWS Blog](https://aws.amazon.com/de/blogs/mt/how-bmw-group-uses-automation-to-achieve-end-to-end-compliance-at-scale-on-aws/)|
+| **Platform Engineering** | [**Generative AI toolkit**](#generative-ai-toolkit)<br>Lead architect for open-source LLM lifecycle automation.<br>Publication: [arXiv](https://arxiv.org/abs/2412.14215) \| Source: [GitHub](https://github.com/awslabs/generative-ai-toolkit) | [**Enterprise agent governance at scale**](#enterprise-agent-governance)<br>Architectural blueprint governing hundreds of agents across 12,500+ developers (MCP gateways, graduated autonomy, deterministic CI/CD guardrails).<br>Publication: [AWS Blog](https://aws.amazon.com/blogs/machine-learning/how-the-bmw-group-governs-hundreds-of-agents-across-thousands-of-developers/) |
 
 
 <a id="-selected-projects"></a>
@@ -45,10 +45,10 @@ Combines OpenTelemetry-based tracing, automated verification and component mocki
 **2023** | Publication: [**AWS Case Study**](https://aws.amazon.com/solutions/case-studies/bmw-generative-ai/), [**AWS blog**](https://aws.amazon.com/blogs/industries/bmw-group-develops-a-genai-assistant-to-accelerate-infrastructure-optimization-on-aws/), Video: [**AWS re:Invent Innovation Talk 2023**](https://youtu.be/1Lat8dP7Eq0?si=V6DHfae2EGjnYsGt&t=2458), additional reach: [**Facebook (~1.9M views)**](https://www.facebook.com/amazonwebservices/videos/1126783061768882)
 > One of the earliest LLM-based multi-agent systems. Built on Amazon Bedrock to optimize cloud infrastructure, delivering eight-digit annual savings. **I ideated and co-designed the system and served as the technical owner leading the development.**
 
-<a id="scaling-cloud-governance"></a>
-### Scaling end-to-end cloud governance
-**2023** | Publication: [**AWS Blog**](https://aws.amazon.com/de/blogs/mt/how-bmw-group-uses-automation-to-achieve-end-to-end-compliance-at-scale-on-aws/), Video: [**AWS re:Invent 2023**](https://youtu.be/nu69JLkc0G8?si=J4G4mUOVnV7qVtGq&t=2332)
-> Automated compliance framework enforcing internal standards across hundreds of AWS accounts at scale. **I ideated the framework, co-led the project, and contributed directly to the development.**
+<a id="enterprise-agent-governance"></a>
+### Enterprise agent governance at scale
+**2026** | Publication: [**AWS Blog**](https://aws.amazon.com/blogs/machine-learning/how-the-bmw-group-governs-hundreds-of-agents-across-thousands-of-developers/)
+> Architectural patterns and infrastructure-as-code blueprints for governing hundreds of autonomous agents across 12,500+ R&D developers without slowing delivery. Combines externalized MCP gateways, per-step graduated autonomy levels, deterministic CI/CD policy gates, and OpenTelemetry intent tracing. **I led the architectural design and served as lead author.**
 
 ### Proactive Care
 **2022** | Video: [**AWS re:Invent 2022**](https://www.youtube.com/watch?v=SI2kk-4Jskk&t=250s)
@@ -72,6 +72,10 @@ Combines OpenTelemetry-based tracing, automated verification and component mocki
 ### Headunit in the cloud (vECU)
 **2023** | Publication: [**AWS Blog**](https://aws.amazon.com/de/blogs/industries/how-bmw-uses-aws-to-scale-and-automate-sdv-with-virtual-ecus/)
 > Virtualization of automotive Android control units on cloud instances to scale testing for 20M+ vehicles. **I led the responsible BMW team, providing strategic guidance and architectural oversight.**
+
+### Scaling end-to-end cloud governance
+**2023** | Publication: [**AWS Blog**](https://aws.amazon.com/de/blogs/mt/how-bmw-group-uses-automation-to-achieve-end-to-end-compliance-at-scale-on-aws/), Video: [**AWS re:Invent 2023**](https://youtu.be/nu69JLkc0G8?si=J4G4mUOVnV7qVtGq&t=2332)
+> Automated compliance framework enforcing internal standards across hundreds of AWS accounts at scale. **I ideated the framework, co-led the project, and contributed directly to the development.**
 
 ### Cloud migration of BMW ConnectedDrive
 **2023** | Publication: [**AWS Blog**](https://aws.amazon.com/de/blogs/migration-and-modernization/accelerating-to-the-cloud-bmw-connecteddrives-migration-to-aws-and-lessons-for-the-road-ahead/)
@@ -172,7 +176,7 @@ You can also check my [Google Scholar account](https://scholar.google.com/citati
 <a id="-public-talks"></a>
 
 1. **J. Kohl**: Developing a GenAI assistant to accelerate cloud infrastructure optimization. *AWS re:Invent 2023*, 2023. [Video](https://youtu.be/1Lat8dP7Eq0?si=MHyavcQvHizv1Vy7&t=2453).
-2. **J. Kohl**: Scaling end-to-end cloud governance. *AWS re:Invent 2023*, 2023. [Video](https://www.youtube.com/watch?v=nu69JLkc0G8?si=J4G4mUOVnV7qVtGq&t=2332).
+2. **J. Kohl**: Scaling end-to-end cloud governance. *AWS re:Invent 2023*, 2023. [Video](https://www.youtube.com/watch?v=nu69JLkc0G8&si=J4G4mUOVnV7qVtGq&t=2332).
 3. **J. Kohl**: BMW Group's AI-based automotive Proactive Care Workflow. *AWS re:Invent 2022*, 2022. [Video](https://www.youtube.com/watch?v=SI2kk-4Jskk&t=250s).
 
 <details>
@@ -182,9 +186,9 @@ You can also check my [Google Scholar account](https://scholar.google.com/citati
 
 1. **J. Kohl, T. Riedl**: Self-hosted models and Sovereign AI: Challenges, Lessons learned and outlook, *Capgemini Sovereign Cloud Night*, 2026.
 2. **L. Boos, F. Musazade, J. Kohl, J. Wagner**: BMW Group's Multi-Agent Approach to Testing Embedded Devices on AWS. *AWS Deep Dive Days Generative AI 2026*, 2026.
-3. **J. Kohl**: Optimizing automotive software development workflows with AI/ GenAI. *Move MOBILITY RE-IMAGINED 2026*, 2026.
-4. **J. Kohl**: Automated Structural/ White-Box Testing of LLM-Based Agents. *EuroSTAR 2026*, 2026.
-5. **J. Kohl**: Optimizing automotive software development workflows with AI/ GenAI. *European AI and software-defined vehicle summit 2026*, 2026.
+3. **J. Kohl**: Optimizing automotive software development workflows with AI / GenAI. *Move MOBILITY RE-IMAGINED 2026*, 2026.
+4. **J. Kohl**: Automated Structural / White-Box Testing of LLM-Based Agents. *EuroSTAR 2026*, 2026.
+5. **J. Kohl**: Optimizing automotive software development workflows with AI / GenAI. *European AI and software-defined vehicle summit 2026*, 2026.
 6. **J. Kohl**: Sports and artificial intelligence. *Professional Darts Corporation (PDC) Europe Poker Charity Turnier 2026*, 2026. [Slides](assets/docs/2026%20PDC%20Europe%20Darts%20Charity%20-%20Sports%20und%20AI.pdf).
 7. **J. Kohl**: Automated structural testing of LLM-based agents. *Google 3 Minutes of AI IRL*, 2025.
 8. **A. Krishnan, J. Kohl**: Accelerated Root Cause Analysis at BMW with Amazon Bedrock Agents. *AWS Deep Dive Days 2025*, 2025.
@@ -209,9 +213,9 @@ You can also check my [Google Scholar account](https://scholar.google.com/citati
 
 1. **M. Luitz, L. Gloger, J. Kohl**: Verfahren und Vorrichtung zur Übertragung von Testszenarien zwischen Software-Agenten, 2026. Link: [German Patent Office](https://register.dpma.de/DPMAregister/pat/register?AKZ=1020251075026).
 2. **L. Gloger, J. Kohl, M. Luitz**: Verfahren zum Testen einer Large-Language-Model-Anwendung, Computerprogramm, Vorrichtung und Fahrzeug, 2026. Link: [German Patent Office](https://register.dpma.de/DPMAregister/pat/register?AKZ=1020251075328).
-3. **J. Kohl, L. Gloger, M. Luitz**: Verfahren zur Fehlererkennung eines Fehlers einer Large-Language-Model-Anwendung, Computerprogramm, Vorrichtung und Fahrzeug, 2026. Link:  [German Patent Office](https://register.dpma.de/DPMAregister/pat/register?AKZ=1020251075417).
-4.  **A. Ganser, J. Kohl**: Method and System for Migrating Software/ Software-Codes between cloud systems, 2025. Link: [German Patent Office](https://register.dpma.de/DPMAregister/pat/register?AKZ=1020241132183).
+3. **J. Kohl, L. Gloger, M. Luitz**: Verfahren zur Fehlererkennung eines Fehlers einer Large-Language-Model-Anwendung, Computerprogramm, Vorrichtung und Fahrzeug, 2026. Link: [German Patent Office](https://register.dpma.de/DPMAregister/pat/register?AKZ=1020251075417).
+4. **A. Ganser, J. Kohl**: Method and System for Migrating Software / Software-Codes between cloud systems, 2025. Link: [German Patent Office](https://register.dpma.de/DPMAregister/pat/register?AKZ=1020241132183).
 5. **P. Tiefenbacher, J. Kohl, T. Billinger**: Method for operating a motor vehicle having an internal combustion engine, control unit and motor vehicle (with reinforcement learning), 2021. Link: [German Patent Office](https://register.dpma.de/DPMAregister/pat/register?AKZ=1020211139821).
-6. **C. Guist, J. Kohl**: Process for the provision of a component by means of additive manufacturing/ Verfahren zur Bereitstellung eines Bauteils mittels additiver Fertigung, 2019. Link: [German Patent Office](https://register.dpma.de/DPMAregister/pat/register?AKZ=1020191344468).
-   
-*Note: 11 patents on artificial intelligence/ Generative AI topics pending. *
+6. **C. Guist, J. Kohl**: Process for the provision of a component by means of additive manufacturing / Verfahren zur Bereitstellung eines Bauteils mittels additiver Fertigung, 2019. Link: [German Patent Office](https://register.dpma.de/DPMAregister/pat/register?AKZ=1020191344468).
+
+*Note: 11 patents on artificial intelligence / Generative AI topics pending.*
