@@ -48,7 +48,7 @@ Combines OpenTelemetry-based tracing, automated verification and component mocki
 <a id="enterprise-agent-governance"></a>
 ### Enterprise agent governance at scale
 **2026** | Publication: [**AWS Blog**](https://aws.amazon.com/blogs/machine-learning/how-the-bmw-group-governs-hundreds-of-agents-across-thousands-of-developers/)
-> Architectural patterns and infrastructure-as-code blueprints for governing hundreds of autonomous agents across 12,500+ R&D developers without slowing delivery. Combines externalized MCP gateways, per-step graduated autonomy levels, deterministic CI/CD policy gates, and OpenTelemetry intent tracing. **I led the architectural design and served as lead author.**
+> Practices and architectural patterns for building, governing, and operating hundreds of agents across 12,500+ R&D developers without sacrificing speed, quality, or compliance. Balances local team experimentation with enterprise standards for safety, security, composability, and cost-efficiency. **I served as lead author.**
 
 ### Proactive Care
 **2022** | Video: [**AWS re:Invent 2022**](https://www.youtube.com/watch?v=SI2kk-4Jskk&t=250s)
