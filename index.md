@@ -15,7 +15,7 @@ My career has evolved from writing **real-time embedded C/C++** for the BMW Supe
 
 I also enjoy teaching an introductory hands-on course on **Machine Learning, Generative AI, and LLM-based agents** at [Fresenius University Munich](https://www.hs-fresenius.com/location/munich/), which also covers **Data Science** and **Reinforcement Learning** for LLM and games ([**Course Materials & Notebooks**](https://github.com/JensKohl/Lecture_Materials_Technical_Applications_Data_Management)).
 
-Additionally, I currently hold 9 professional certifications across AWS, Google Cloud, and agile leadership.
+Additionally, I currently hold 6 professional certifications across AWS and Google Cloud.
 
 ## 🏆 Featured Highlights
 
@@ -101,7 +101,7 @@ Combines OpenTelemetry-based tracing, automated verification and component mocki
 ## 📜 Professional Certifications
 <a id="-certifications"></a>
 
-I hold several certifications across machine learning, cloud development, and agile methodologies.
+I hold several certifications across machine learning and cloud development.
 
 <details>
 <summary><b>View all certifications</b></summary>
@@ -116,11 +116,6 @@ I hold several certifications across machine learning, cloud development, and ag
 #### Google Cloud (GCP)
 * **Professional Data Engineer**
 * **Generative AI Leader**
-* **Professional Machine Learning Engineer** (inactive)
-
-#### Agile & Leadership
-* **Professional Scrum Master I (PSM I)**
-* **Professional Scrum Product Owner I (PSPO I)**
 
 *All credentials can be verified on my [**Credly Profile**](https://www.credly.com/users/jens-kohl/badges).*
 
@@ -157,7 +152,7 @@ You can also check my [Google Scholar account](https://scholar.google.com/citati
 10. **J. Kohl and A. Bauer**: Role-based diagnosis for distributed vehicle functions. In *Proceedings of the 21st International Workshop on the Principles of Diagnosis (DX)*, 2010. [Link](assets/docs/2010%20Role-Based%20Diagnosis%20for%20Distributed%20Vehicle%20Functions.pdf).
 
 ### Non-peer reviewed publications
-1. **J. Kohl, L. Stappen, M. Haubold, V. Wenninger, B. Jones, V. Omeltchenko, A. Krishnan**: How the BMW Group Governs Hundreds of Agents across thousands of developers, 2026. [AWS Blog](https://aws.amazon.com/blogs/machine-learning/how-the-bmw-group-governs-hundreds-of-agents-across-thousands-of-developers/).
+1. **J. Kohl, A. L. Krishnan, B. Jones, L. Stappen, M. Haubold, V. Wenninger, V. Omeltchenko**: How the BMW Group Governs Hundreds of Agents across thousands of developers, 2026. [AWS Blog](https://aws.amazon.com/blogs/machine-learning/how-the-bmw-group-governs-hundreds-of-agents-across-thousands-of-developers/).
 2. **M. Menzel, J. Kohl**: Small models, high quality: Inside BMW Group’s experiments evaluating domain-specific language models, 2026. [Google Blog](https://cloud.google.com/blog/topics/manufacturing/how-bmw-is-testing-slms-not-llms-for-in-vehicle-voice-commands).
 3. **J. Wildgruber, J. Kohl, T. Bindel, L. Gloger, T. Takher, O. Kruse, H. Vu, A. Krisnan, S. Saxena, K. Robins**: Innovating at speed: BMW's Generative AI solution for cloud incident analysis, 2025. [AWS Blog](https://aws.amazon.com/blogs/machine-learning/innovating-at-speed-bmws-generative-ai-solution-for-cloud-incident-analysis/).
 4. **P. Altmann, A. Gross, C. Müller, J. Kohl, J. Frielinghaus, L. Mödl, S. Marzani**: How BMW is using AWS as native development target to scale and automate embedded software development, 2025. [AWS Blog](https://aws.amazon.com/de/blogs/industries/how-bmw-uses-aws-to-scale-and-automate-sdv-with-virtual-ecus/).
@@ -175,19 +170,19 @@ You can also check my [Google Scholar account](https://scholar.google.com/citati
 ## 🎤 Public Talks
 <a id="-public-talks"></a>
 
-1. **J. Kohl**: Developing a GenAI assistant to accelerate cloud infrastructure optimization. *AWS re:Invent 2023*, 2023. [Video](https://youtu.be/1Lat8dP7Eq0?si=MHyavcQvHizv1Vy7&t=2453).
-2. **J. Kohl**: Scaling end-to-end cloud governance. *AWS re:Invent 2023*, 2023. [Video](https://www.youtube.com/watch?v=nu69JLkc0G8&si=J4G4mUOVnV7qVtGq&t=2332).
-3. **J. Kohl**: BMW Group's AI-based automotive Proactive Care Workflow. *AWS re:Invent 2022*, 2022. [Video](https://www.youtube.com/watch?v=SI2kk-4Jskk&t=250s).
+1. **J. Kohl**: Automated Structural / White-Box Testing of LLM-Based Agents. *34th EuroSTAR Software Testing Conference*, 2026.
+2. **J. Kohl**: Developing a GenAI assistant to accelerate cloud infrastructure optimization. *AWS re:Invent 2023*, 2023. [Video](https://youtu.be/1Lat8dP7Eq0?si=MHyavcQvHizv1Vy7&t=2453).
+3. **J. Kohl**: Scaling end-to-end cloud governance. *AWS re:Invent 2023*, 2023. [Video](https://www.youtube.com/watch?v=nu69JLkc0G8&si=J4G4mUOVnV7qVtGq&t=2332).
 
 <details>
 <summary><b>Selected public talks</b>
 </summary>
 <div markdown="1">
 
-1. **J. Kohl, T. Riedl**: Self-hosted models and Sovereign AI: Challenges, Lessons learned and outlook, *Capgemini Sovereign Cloud Night*, 2026.
+1. **J. Kohl, T. Riedl**: Self-hosted models and Sovereign AI: Challenges, lessons learned, and outlook. *Capgemini Sovereign Cloud Night*, 2026.
 2. **L. Boos, F. Musazade, J. Kohl, J. Wagner**: BMW Group's Multi-Agent Approach to Testing Embedded Devices on AWS. *AWS Deep Dive Days Generative AI 2026*, 2026.
 3. **J. Kohl**: Optimizing automotive software development workflows with AI / GenAI. *Move MOBILITY RE-IMAGINED 2026*, 2026.
-4. **J. Kohl**: Automated Structural / White-Box Testing of LLM-Based Agents. *EuroSTAR 2026*, 2026.
+4. **J. Kohl**: Automated Structural / White-Box Testing of LLM-Based Agents. *34th EuroSTAR Software Testing Conference*, 2026.
 5. **J. Kohl**: Optimizing automotive software development workflows with AI / GenAI. *European AI and software-defined vehicle summit 2026*, 2026.
 6. **J. Kohl**: Sports and artificial intelligence. *Professional Darts Corporation (PDC) Europe Poker Charity Turnier 2026*, 2026. [Slides](assets/docs/2026%20PDC%20Europe%20Darts%20Charity%20-%20Sports%20und%20AI.pdf).
 7. **J. Kohl**: Automated structural testing of LLM-based agents. *Google 3 Minutes of AI IRL*, 2025.
